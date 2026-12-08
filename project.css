@@ -24,9 +24,9 @@ li{
 .padded{ 
     display: block;
     margin-left: auto;
-    margin-right: auto;
-    padding:35px;
+    padding:10px;
 }
+
 .col-6 {
     padding:10px;
 }
@@ -38,4 +38,18 @@ li{
 .body{
     background-color: #E5D6B7;
     color: black;
+}
+
+.team-photo{
+    display: block;
+    width: 50%;
+    height: 380px;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 6px;
+}
+.logo{ 
+    width: 500px;
+    height: 500px;
 }
